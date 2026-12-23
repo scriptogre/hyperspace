@@ -51,6 +51,8 @@ HEALTHCHECK --interval=30s --timeout=3s --retries=10 --start-period=10s \
 
 USER non-root
 EXPOSE 8000
+ENTRYPOINT ["sh", "/code/scripts/migrate-and-run"]
+CMD ["granian", "--interface", "asgi", "--host", "0.0.0.0", "app.main:app"]
 
 
 # - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
