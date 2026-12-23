@@ -1,11 +1,9 @@
-.env
-.git
-.venv
-**/__pycache__
-.pytest_cache
-.ruff_cache
-bench/results
-node_modules
-playwright-report
-test-results
-*.png
+# Only send application files to the builder.
+*
+!pyproject.toml
+!uv.lock
+!app/
+!scripts/
+**/.env*
+**/*.key
+**/*.pem
